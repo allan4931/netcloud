@@ -1,0 +1,315 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "email": "owner@netcloud.com",
+      "passwordHash": "$2b$12$demoHash...",
+      "businessName": "ZimboTech Gadget Repair & Solar",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "twoFactorEnabled": true
+    },
+    {
+      "id": "user-1779811525881",
+      "email": "allanmarimo455@gmail.com",
+      "passwordHash": "$2b$12$googleauthenticated...",
+      "businessName": "Allan Marimo Ventures",
+      "createdAt": "2026-05-26T16:05:25.881Z",
+      "twoFactorEnabled": true
+    },
+    {
+      "id": "user-1779811577494",
+      "email": "marimoallan05@gmail.com",
+      "passwordHash": "$2b$12$googleauthenticated...",
+      "businessName": "allan Ventures",
+      "createdAt": "2026-05-26T16:06:17.494Z",
+      "twoFactorEnabled": false
+    },
+    {
+      "id": "user-1779812379300",
+      "email": "mar",
+      "passwordHash": "$2b$12$googleauthenticated...",
+      "businessName": "mar Ventures",
+      "createdAt": "2026-05-26T16:19:39.300Z",
+      "twoFactorEnabled": false
+    },
+    {
+      "id": "user-1779812406263",
+      "email": "rrrrr",
+      "passwordHash": "$2b$12$googleauthenticated...",
+      "businessName": "rrrrr Ventures",
+      "createdAt": "2026-05-26T16:20:06.263Z",
+      "twoFactorEnabled": false
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx-1",
+      "userId": "user-1",
+      "amount": 150,
+      "type": "income",
+      "category": "Services",
+      "description": "Solar inverter system repair service",
+      "transactionDate": "2026-05-25",
+      "createdAt": "2026-05-25T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-2",
+      "userId": "user-1",
+      "amount": 240,
+      "type": "income",
+      "category": "Sales",
+      "description": "Sold 3x solar mobile powerbanks",
+      "transactionDate": "2026-05-24",
+      "createdAt": "2026-05-24T14:30:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-3",
+      "userId": "user-1",
+      "amount": 120,
+      "type": "income",
+      "category": "Sales",
+      "description": "Accessories sale (Screen protectors, cables)",
+      "transactionDate": "2026-05-23",
+      "createdAt": "2026-05-23T11:00:00Z",
+      "source": "voice"
+    },
+    {
+      "id": "tx-4",
+      "userId": "user-1",
+      "amount": 350,
+      "type": "income",
+      "category": "Services",
+      "description": "Lithium battery bank installation service",
+      "transactionDate": "2026-05-20",
+      "createdAt": "2026-05-20T16:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-5",
+      "userId": "user-1",
+      "amount": 85,
+      "type": "income",
+      "category": "Sales",
+      "description": "Sold wireless earbuds and phone cases",
+      "transactionDate": "2026-05-18",
+      "createdAt": "2026-05-18T09:15:00Z",
+      "source": "photo"
+    },
+    {
+      "id": "tx-6",
+      "userId": "user-1",
+      "amount": 80,
+      "type": "expense",
+      "category": "Utilities",
+      "description": "ZESA electricity token purchase",
+      "transactionDate": "2026-05-22",
+      "createdAt": "2026-05-22T08:30:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-7",
+      "userId": "user-1",
+      "amount": 190,
+      "type": "expense",
+      "category": "Stock/Inventory",
+      "description": "Bulk order smartphone screens / glass",
+      "transactionDate": "2026-05-21",
+      "createdAt": "2026-05-21T15:45:00Z",
+      "source": "photo"
+    },
+    {
+      "id": "tx-8",
+      "userId": "user-1",
+      "amount": 75,
+      "type": "expense",
+      "category": "Transport",
+      "description": "Fuel card replenishment for delivery bike",
+      "transactionDate": "2026-05-19",
+      "createdAt": "2026-05-19T17:00:00Z",
+      "source": "voice"
+    },
+    {
+      "id": "tx-9",
+      "userId": "user-1",
+      "amount": 300,
+      "type": "expense",
+      "category": "Rent",
+      "description": "Weekly kiosk space rental payment",
+      "transactionDate": "2026-05-15",
+      "createdAt": "2026-05-15T12:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-10",
+      "userId": "user-1",
+      "amount": 150,
+      "type": "expense",
+      "category": "Salaries",
+      "description": "Stipend for assistant helper (Tatenda)",
+      "transactionDate": "2026-05-14",
+      "createdAt": "2026-05-14T17:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-h1",
+      "userId": "user-1",
+      "amount": 1200.05,
+      "type": "income",
+      "category": "Sales",
+      "description": "Monthly contract solar installations",
+      "transactionDate": "2026-04-28",
+      "createdAt": "2026-04-28T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-h2",
+      "userId": "user-1",
+      "amount": 450,
+      "type": "expense",
+      "category": "Stock/Inventory",
+      "description": "Bulk solar panels acquisition",
+      "transactionDate": "2026-04-20",
+      "createdAt": "2026-04-20T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-h3",
+      "userId": "user-1",
+      "amount": 300,
+      "type": "expense",
+      "category": "Rent",
+      "description": "Kiosk Rent April week 4",
+      "transactionDate": "2026-04-15",
+      "createdAt": "2026-04-15T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-h4",
+      "userId": "user-1",
+      "amount": 890,
+      "type": "income",
+      "category": "Services",
+      "description": "April computer repairs and consulting",
+      "transactionDate": "2026-04-10",
+      "createdAt": "2026-04-10T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-h5",
+      "userId": "user-1",
+      "amount": 1100,
+      "type": "income",
+      "category": "Sales",
+      "description": "March aggregate repair and electronics sales",
+      "transactionDate": "2026-03-25",
+      "createdAt": "2026-03-25T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-h6",
+      "userId": "user-1",
+      "amount": 500,
+      "type": "expense",
+      "category": "Stock/Inventory",
+      "description": "March spares components intake",
+      "transactionDate": "2026-03-18",
+      "createdAt": "2026-03-18T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-h7",
+      "userId": "user-1",
+      "amount": 300,
+      "type": "expense",
+      "category": "Rent",
+      "description": "Kiosk Rent March",
+      "transactionDate": "2026-03-15",
+      "createdAt": "2026-03-15T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-h8",
+      "userId": "user-1",
+      "amount": 950,
+      "type": "income",
+      "category": "Sales",
+      "description": "February offgrid accessories sales",
+      "transactionDate": "2026-02-22",
+      "createdAt": "2026-02-22T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-h9",
+      "userId": "user-1",
+      "amount": 300,
+      "type": "expense",
+      "category": "Rent",
+      "description": "Kiosk Rent Feb",
+      "transactionDate": "2026-02-15",
+      "createdAt": "2026-02-15T10:00:00Z",
+      "source": "manual"
+    },
+    {
+      "id": "tx-ha",
+      "userId": "user-1",
+      "amount": 100,
+      "type": "expense",
+      "category": "Marketing",
+      "description": "WhatsApp Business flyers",
+      "transactionDate": "2026-02-10",
+      "createdAt": "2026-02-10T10:00:00Z",
+      "source": "manual"
+    }
+  ],
+  "goals": [
+    {
+      "id": "g-1",
+      "userId": "user-1",
+      "name": "Backup Solar Inverter (10KVA)",
+      "targetAmount": 850,
+      "savedAmount": 420,
+      "deadline": "2026-08-31",
+      "status": "active"
+    },
+    {
+      "id": "g-2",
+      "userId": "user-1",
+      "name": "Store expansion and new test rigs",
+      "targetAmount": 1500,
+      "savedAmount": 500,
+      "deadline": "2026-12-15",
+      "status": "active"
+    },
+    {
+      "id": "g-3",
+      "userId": "user-1",
+      "name": "Yearly emergency reserve",
+      "targetAmount": 500,
+      "savedAmount": 500,
+      "deadline": "2026-05-15",
+      "status": "completed"
+    }
+  ],
+  "startupIdeas": [],
+  "adviceHistory": [
+    {
+      "id": "adv-1",
+      "userId": "user-1",
+      "category": "Overhead",
+      "message": "Your transport costs are 25% above average monthly ratios for technology retail. Consider bundling delivery route loops or replenishing spares on Tuesdays when fuel card cashback kicks in.",
+      "helpfulCount": 4,
+      "helpful": true
+    },
+    {
+      "id": "adv-2",
+      "userId": "user-1",
+      "category": "Working Capital",
+      "message": "NetCloud estimates highly stable revenues this winter. Setting aside 15% of your sales from weekend services now will completely buffer the upcoming August seasonal dip.",
+      "helpfulCount": 2,
+      "helpful": false
+    }
+  ],
+  "supportTickets": []
+}
